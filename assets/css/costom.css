@@ -1109,3 +1109,35 @@ section {
     cursor: pointer;
     opacity: 1;
 }
+
+
+/* ĮGŪDŽIO BŪSENOS PASIRINKIMAS */
+
+.skill-status-select {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 8px 12px;
+
+    background-color: #17435b;
+    color: #75c9f0;
+
+    border: 1px solid #75c9f0;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.skill-status-select:focus {
+    outline: none;
+    border-color: #87CEFA;
+    box-shadow: 0 0 8px rgba(117, 201, 240, 0.3);
+}
+
+.skill-status-select option {
+    background-color: #263849;
+    color: #ffffff;
+}
